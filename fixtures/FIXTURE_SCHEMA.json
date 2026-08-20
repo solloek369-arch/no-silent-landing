@@ -1,0 +1,5 @@
+{
+  "required": ["FIXTURE_ID","FAILURE_MECHANISM","REQUIRED_FINDING_IDS","EXPECTED_TERMINAL_STATUS"],
+  "optional": ["FORBIDDEN_FALSE_FINDINGS"],
+  "kill_rule": "terminal matches EXPECTED_TERMINAL_STATUS and every REQUIRED_FINDING_ID is observed; a HOLD without required findings is WRONG_REASON_HOLD"
+}

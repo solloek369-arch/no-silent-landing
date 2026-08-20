@@ -1,0 +1,9 @@
+# Run from the public-candidate root. Both commands append raw matches to
+# PUBLIC_CLEAN_GREP_OUTPUT.txt. Character classes keep the scan command from
+# becoming a false match for the sensitive strings it detects.
+
+rg -n -I --hidden --no-ignore-vcs -e '/(?:U[s]ers|p[r]ivate|h[o]me|V[o]lumes|o[p]t/h[o]mebrew)/[^[:space:]"<>)]+' -e 'C:\\U[s]ers\\[^[:space:]"<>)]+' -e '[[:alnum:]._%+-]+@[[:alnum:].-]+\.[[:alpha:]]{2,}' -e 'Documents/B[O]NSAI|/D[o]wnloads/|/(?:private/)?t[m]p/[^[:space:]"<>)]+' . >> PUBLIC_CLEAN_GREP_OUTPUT.txt || true
+
+current_user=$(id -un); current_host=$(hostname); current_host_short=$(hostname -s); rg -n -I --hidden --no-ignore-vcs -e "(^|[/\\\\])${current_user}([/\\\\]|$)|${current_user}@|${current_host}|${current_host_short}" . >> PUBLIC_CLEAN_GREP_OUTPUT.txt || true
+
+find . -print | rg -n -e '/(?:U[s]ers|p[r]ivate|h[o]me|V[o]lumes|o[p]t/h[o]mebrew)/' -e 'C:\\U[s]ers\\' -e 'Documents/B[O]NSAI|/D[o]wnloads/|/(?:private/)?t[m]p/' >> PUBLIC_CLEAN_GREP_OUTPUT.txt || true

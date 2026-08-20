@@ -1,0 +1,7 @@
+[
+ {"donor_id":"SOURCE_GATE_36","source_path":"<DONOR_SOURCE_GATE>","source_tree_id_before":"3427322abd6bb7edccb12353913a32af3a0fabc490e693b3171e1f6d09eea802","source_tree_id_after":"3427322abd6bb7edccb12353913a32af3a0fabc490e693b3171e1f6d09eea802","mutated":"NO","status_inherited":false},
+ {"donor_id":"CLAIM_PROTECTION_LINEAGE_V0_2_1","source_path":"<DONOR_CLAIM_PROTECTION>","source_tree_id_before":"3f59f01957e2ca7499f731bc32d409d33241a7dd54b648c8397198540878ed69","source_tree_id_after":"3f59f01957e2ca7499f731bc32d409d33241a7dd54b648c8397198540878ed69","mutated":"NO","status_inherited":false},
+ {"donor_id":"LANDING_LIGHTS_V0_9","source_path":"<DONOR_LANDING_LIGHTS_ZIP>","source_sha256_before":"9a334c26ba0ec1497f3cae606edc93f90b801045ad902509134b05ca3d38a6f7","source_sha256_after":"9a334c26ba0ec1497f3cae606edc93f90b801045ad902509134b05ca3d38a6f7","mutated":"NO","status_inherited":false},
+ {"donor_id":"TMAA_V0_4_R4_N2","source_path":"<DONOR_TMAA>","source_tree_id_before":"e246802747d283e508cef2ef893c85162b345fb20bbe2902fea04384c60eabc7","source_tree_id_after":"e246802747d283e508cef2ef893c85162b345fb20bbe2902fea04384c60eabc7","mutated":"NO","status_inherited":false},
+ {"donor_id":"EXTERNAL_CLOSURE_V0_2_PACKET","source_path":"<DONOR_EXTERNAL_CLOSURE>","source_tree_id_before":"e97fe3d189bc5855e66d0c1874d8510cf4d650370057cb1861764b9f6d5f1aa1","source_tree_id_after":"e97fe3d189bc5855e66d0c1874d8510cf4d650370057cb1861764b9f6d5f1aa1","mutated":"NO","status_inherited":false}
+]

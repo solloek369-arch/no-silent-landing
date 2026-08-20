@@ -1,0 +1,10 @@
+{
+  "schema": "local-license-binding-v1",
+  "license": "Apache-2.0",
+  "source_object": "<LOCAL_BOUND_LICENSE_SOURCE>",
+  "source_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+  "shipped_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+  "byte_identical": true,
+  "reconstructed_from_memory": false,
+  "external_research_used": false
+}

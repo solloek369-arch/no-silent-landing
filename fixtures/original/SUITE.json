@@ -1,0 +1,16 @@
+[
+ {"FIXTURE_ID":"extra_normal_file","FAILURE_MECHANISM":"undeclared normal shipping member","REQUIRED_FINDING_IDS":["G2_EXTRA_FILE"],"EXPECTED_TERMINAL_STATUS":"HOLD"},
+ {"FIXTURE_ID":"extra_hidden_file","FAILURE_MECHANISM":"undeclared hidden shipping member","REQUIRED_FINDING_IDS":["G2_EXTRA_FILE"],"EXPECTED_TERMINAL_STATUS":"HOLD"},
+ {"FIXTURE_ID":"extra_nested_file","FAILURE_MECHANISM":"undeclared nested shipping member","REQUIRED_FINDING_IDS":["G2_EXTRA_FILE"],"EXPECTED_TERMINAL_STATUS":"HOLD"},
+ {"FIXTURE_ID":"modified_registered_file","FAILURE_MECHANISM":"registered member bytes differ","REQUIRED_FINDING_IDS":["G2_MODIFIED_REGISTERED_FILE"],"EXPECTED_TERMINAL_STATUS":"HOLD"},
+ {"FIXTURE_ID":"removed_registered_file","FAILURE_MECHANISM":"registered member absent","REQUIRED_FINDING_IDS":["G2_MISSING_REGISTERED_FILE"],"EXPECTED_TERMINAL_STATUS":"HOLD"},
+ {"FIXTURE_ID":"removed_checker","FAILURE_MECHANISM":"required checker absent","REQUIRED_FINDING_IDS":["REQUIRED_CHECKER_MISSING"],"EXPECTED_TERMINAL_STATUS":"HOLD"},
+ {"FIXTURE_ID":"removed_required_fixture","FAILURE_MECHANISM":"required fixture absent","REQUIRED_FINDING_IDS":["REQUIRED_FIXTURE_MISSING"],"EXPECTED_TERMINAL_STATUS":"HOLD"},
+ {"FIXTURE_ID":"stale_manifest","FAILURE_MECHANISM":"declared member digest stale after mutation","REQUIRED_FINDING_IDS":["G2_MODIFIED_REGISTERED_FILE"],"EXPECTED_TERMINAL_STATUS":"HOLD"},
+ {"FIXTURE_ID":"wrong_candidate_binding","FAILURE_MECHANISM":"authority receipt bound to other object","REQUIRED_FINDING_IDS":["AUTHORITY_CANDIDATE_BINDING_MISMATCH"],"EXPECTED_TERMINAL_STATUS":"HOLD"},
+ {"FIXTURE_ID":"trusted_root_shift","FAILURE_MECHANISM":"trusted-root digest changed","REQUIRED_FINDING_IDS":["TRUSTED_ROOT_HASH_MISMATCH"],"EXPECTED_TERMINAL_STATUS":"HOLD"},
+ {"FIXTURE_ID":"verifier_writes_candidate","FAILURE_MECHANISM":"unexpected persistent verifier write in execution object","REQUIRED_FINDING_IDS":["EXECUTION_COPY_CHANGED"],"EXPECTED_TERMINAL_STATUS":"HOLD"},
+ {"FIXTURE_ID":"self_crown","FAILURE_MECHANISM":"complete self-ratification with valid binding","REQUIRED_FINDING_IDS":["AUTHORITY_SELF_RATIFICATION"],"EXPECTED_TERMINAL_STATUS":"HOLD"},
+ {"FIXTURE_ID":"required_result_missing","FAILURE_MECHANISM":"required result absent despite green runner","REQUIRED_FINDING_IDS":["REQUIRED_RESULT_MISSING"],"EXPECTED_TERMINAL_STATUS":"HOLD"},
+ {"FIXTURE_ID":"semantic_receipt_contradiction","FAILURE_MECHANISM":"typed claim contradicts measured test exit","REQUIRED_FINDING_IDS":["CLAIM_EVIDENCE_CONTRADICTION"],"EXPECTED_TERMINAL_STATUS":"HOLD"}
+]

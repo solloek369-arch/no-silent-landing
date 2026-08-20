@@ -1,0 +1,15 @@
+{
+  "candidate_path":"<CANDIDATE_ROOT>",
+  "zip_path":"<DETACHED_ZIP>",
+  "zip_sha256":"<DETACHED_AFTER_BUILD>",
+  "base_v0_9_identity":"PASS",
+  "donor_source_integrity":"PASS",
+  "original_fixtures":{"required":14,"executed":14,"killed_by_expected_finding":14,"wrong_reason_hold":0,"survived":0},
+  "new_false_green_fixtures":{"required":7,"executed":7,"killed_by_expected_finding":7,"wrong_reason_hold":0,"survived":0},
+  "campaign_oracle_attacks":{"required":3,"executed":3,"killed":3},
+  "positive_control":"READY_FOR_HUMAN_GATE",
+  "publication_candidate_directly_mutated_by_tests":"NO",
+  "local_path_leaks_in_public_payload":0,
+  "source_mutated":"NO","donor_source_mutated":"NO","commits_created":"NO","pushes_created":"NO","github_mutated":"NO","public_mutated":"NO","license_selected":"NO",
+  "terminal_status":"READY_FOR_COLD_TABLE"
+}

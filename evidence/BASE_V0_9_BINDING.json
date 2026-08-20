@@ -1,0 +1,10 @@
+{
+  "base":"<BASE_V0_9>",
+  "expected_zip_sha256":"3c8a4df686b32bbc6412849ba810774c1fa82fbf4c303f18c86d2491fce638d3",
+  "actual_zip_sha256":"3c8a4df686b32bbc6412849ba810774c1fa82fbf4c303f18c86d2491fce638d3",
+  "v0_9_tree_id_before":"d4a31804440680a9c01c503c681c8d727df226da200f78bc36b815518233b189",
+  "v0_9_tree_id_after":"d4a31804440680a9c01c503c681c8d727df226da200f78bc36b815518233b189",
+  "manifest_verified":"YES",
+  "identical":"YES",
+  "base_v0_9_identity":"PASS"
+}

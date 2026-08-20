@@ -1,0 +1,49 @@
+{
+  "schema": "public-clean-table-handoff-v1",
+  "questions": [
+    {
+      "id": "Q1_IDENTITY",
+      "question": "Is the functional core byte-identical to frozen V0.9.1?",
+      "answer": "YES"
+    },
+    {
+      "id": "Q2_PRIVACY",
+      "question": "Does the complete public payload contain zero unwanted local/private references, supported by raw zero-match scan evidence?",
+      "answer": "YES"
+    },
+    {
+      "id": "Q3_HONESTY",
+      "question": "Does README prominently contain the research-preview label, NOT CLAIMED boundary, all seven known open attacks, and the statement that READY_FOR_HUMAN_GATE is not GO_PUBLIC?",
+      "answer": "YES"
+    },
+    {
+      "id": "Q4_INTEGRITY",
+      "question": "Do existing packaging/integrity checks pass and does the final manifest correspond exactly to the shipped bytes?",
+      "answer": "YES"
+    }
+  ],
+  "frozen_v0_9_1_identity": "PASS",
+  "functional_core_byte_identical": "YES",
+  "license_file": "Apache-2.0",
+  "notice_present": "YES",
+  "public_clean_grep_matches": 0,
+  "known_open_attacks_in_readme": 7,
+  "not_claimed_boundary_present": "YES",
+  "research_preview_label_present": "YES",
+  "ready_for_human_gate_not_go_public_present": "YES",
+  "packaging_integrity": "PASS",
+  "manifest_mismatches": 0,
+  "unmanifested_payloads": 0,
+  "path_traversal": 0,
+  "duplicate_entries": 0,
+  "case_collisions": 0,
+  "symlinks": 0,
+  "functional_code_changed": "NO",
+  "new_tests_added": "NO",
+  "known_attacks_repaired": "NO",
+  "commits_created": "NO",
+  "pushes_created": "NO",
+  "github_mutated": "NO",
+  "publication_occurred": "NO",
+  "terminal_status": "READY_FOR_LOEK_GO_PUBLIC"
+}

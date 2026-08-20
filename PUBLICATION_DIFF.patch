@@ -1,0 +1,641 @@
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/FUNCTIONAL_CORE_AFTER.sha256 PREVIEW/FUNCTIONAL_CORE_AFTER.sha256
+--- BASE/FUNCTIONAL_CORE_AFTER.sha256	1970-01-01 01:00:00
++++ PREVIEW/FUNCTIONAL_CORE_AFTER.sha256	2026-08-20 09:44:08
+@@ -0,0 +1,19 @@
++5cae6268376bf81db2a4568011c0754bf9c9972ba855aca1a319c3cc10a519b3  fixtures/FIXTURE_SCHEMA.json
++056950042090af0ff0510a2bac40d29aaca622c9adacdc45a9667e1f3cb43438  fixtures/donor_bound/FIXTURE_PROVENANCE.json
++e747fcb2006d52a0833a52869ba7258ef8f26f2a3676ab5beda88518315bcdaa  fixtures/false_green/SUITE.json
++662ab8f72abb257e696d52c5998d7914edd00475866bf1db709f549d8b9e1b95  fixtures/original/SUITE.json
++3c5428f40d5ba75918ae085050a2f669c122bd33075de3946675d69248221dc0  policy/publication_gate.example.json
++984a4a8caabc7c2d6f0ab551bd00b5bfafc97a7a40398e38f0eed410fc2cde5c  source/publication_gate/__init__.py
++9422c7e405d39748a47d3f12fe82173d8afa7f33a7fbfb1ef61fa03e624d6e46  source/publication_gate/authority.py
++658f555853d6a36e1c6d9189492af852a1ad5c68c297e94a0939149c8b6e0d97  source/publication_gate/bounded_path.py
++7c0139b2c8ed066aba2d9b145d626f7dc7621decd83ebff049caa0750299547a  source/publication_gate/claim_gate.py
++2c872c8d91421a3e1555b924da429c02b105ccc847a788d14ac931a89d0449af  source/publication_gate/cli.py
++ce52cc1de58161c4d1b354cdfb3b9164a6a36c5d4b93dbc48939cee92ab546e4  source/publication_gate/correspondence.py
++645ce19fda71db78960c87050e42cd24e23bdf9f508453db5399be8289721aeb  source/publication_gate/identity.py
++8b7da781d7218e7f968ce92189c47fc6cdf36d577584aadb3bd0019a115c53cc  source/publication_gate/inventory.py
++b5f0aba9f9b63c3e2965a0b9a13db8d3729a295e08619db0f564ee6826563fce  source/publication_gate/projection.py
++ff82dad93c42de0badcc7f69b036fd54ee9bac343478a5b7dda43c39bcab6782  source/publication_gate/provenance.py
++2e30b8f2b89e4b7c92ec41d5c4c65bbfa31fbe3544f665f048fec62d7ccf5235  source/publication_gate/receipt.py
++24041557d6b7a8c66c9b9f83317e5ff5b883d114bc6e14aa41fd38faee9770b0  source/publication_gate/test_binding.py
++c517417ac2608516474a5a2f20591bc8d6f884c7b6f13844b708033ed3f245ca  tests/run_cold_campaign.py
++3f8b323b13075f59063e422ff1fecedfeea80f60915f658fff1dc82b8f13e14d  tests/test_gate.py
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/FUNCTIONAL_CORE_AFTER.txt PREVIEW/FUNCTIONAL_CORE_AFTER.txt
+--- BASE/FUNCTIONAL_CORE_AFTER.txt	1970-01-01 01:00:00
++++ PREVIEW/FUNCTIONAL_CORE_AFTER.txt	2026-08-20 09:44:08
+@@ -0,0 +1,19 @@
++fixtures/FIXTURE_SCHEMA.json
++fixtures/donor_bound/FIXTURE_PROVENANCE.json
++fixtures/false_green/SUITE.json
++fixtures/original/SUITE.json
++policy/publication_gate.example.json
++source/publication_gate/__init__.py
++source/publication_gate/authority.py
++source/publication_gate/bounded_path.py
++source/publication_gate/claim_gate.py
++source/publication_gate/cli.py
++source/publication_gate/correspondence.py
++source/publication_gate/identity.py
++source/publication_gate/inventory.py
++source/publication_gate/projection.py
++source/publication_gate/provenance.py
++source/publication_gate/receipt.py
++source/publication_gate/test_binding.py
++tests/run_cold_campaign.py
++tests/test_gate.py
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/FUNCTIONAL_CORE_BEFORE.sha256 PREVIEW/FUNCTIONAL_CORE_BEFORE.sha256
+--- BASE/FUNCTIONAL_CORE_BEFORE.sha256	1970-01-01 01:00:00
++++ PREVIEW/FUNCTIONAL_CORE_BEFORE.sha256	2026-08-20 09:44:08
+@@ -0,0 +1,19 @@
++5cae6268376bf81db2a4568011c0754bf9c9972ba855aca1a319c3cc10a519b3  fixtures/FIXTURE_SCHEMA.json
++056950042090af0ff0510a2bac40d29aaca622c9adacdc45a9667e1f3cb43438  fixtures/donor_bound/FIXTURE_PROVENANCE.json
++e747fcb2006d52a0833a52869ba7258ef8f26f2a3676ab5beda88518315bcdaa  fixtures/false_green/SUITE.json
++662ab8f72abb257e696d52c5998d7914edd00475866bf1db709f549d8b9e1b95  fixtures/original/SUITE.json
++3c5428f40d5ba75918ae085050a2f669c122bd33075de3946675d69248221dc0  policy/publication_gate.example.json
++984a4a8caabc7c2d6f0ab551bd00b5bfafc97a7a40398e38f0eed410fc2cde5c  source/publication_gate/__init__.py
++9422c7e405d39748a47d3f12fe82173d8afa7f33a7fbfb1ef61fa03e624d6e46  source/publication_gate/authority.py
++658f555853d6a36e1c6d9189492af852a1ad5c68c297e94a0939149c8b6e0d97  source/publication_gate/bounded_path.py
++7c0139b2c8ed066aba2d9b145d626f7dc7621decd83ebff049caa0750299547a  source/publication_gate/claim_gate.py
++2c872c8d91421a3e1555b924da429c02b105ccc847a788d14ac931a89d0449af  source/publication_gate/cli.py
++ce52cc1de58161c4d1b354cdfb3b9164a6a36c5d4b93dbc48939cee92ab546e4  source/publication_gate/correspondence.py
++645ce19fda71db78960c87050e42cd24e23bdf9f508453db5399be8289721aeb  source/publication_gate/identity.py
++8b7da781d7218e7f968ce92189c47fc6cdf36d577584aadb3bd0019a115c53cc  source/publication_gate/inventory.py
++b5f0aba9f9b63c3e2965a0b9a13db8d3729a295e08619db0f564ee6826563fce  source/publication_gate/projection.py
++ff82dad93c42de0badcc7f69b036fd54ee9bac343478a5b7dda43c39bcab6782  source/publication_gate/provenance.py
++2e30b8f2b89e4b7c92ec41d5c4c65bbfa31fbe3544f665f048fec62d7ccf5235  source/publication_gate/receipt.py
++24041557d6b7a8c66c9b9f83317e5ff5b883d114bc6e14aa41fd38faee9770b0  source/publication_gate/test_binding.py
++c517417ac2608516474a5a2f20591bc8d6f884c7b6f13844b708033ed3f245ca  tests/run_cold_campaign.py
++3f8b323b13075f59063e422ff1fecedfeea80f60915f658fff1dc82b8f13e14d  tests/test_gate.py
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/FUNCTIONAL_CORE_BEFORE.txt PREVIEW/FUNCTIONAL_CORE_BEFORE.txt
+--- BASE/FUNCTIONAL_CORE_BEFORE.txt	1970-01-01 01:00:00
++++ PREVIEW/FUNCTIONAL_CORE_BEFORE.txt	2026-08-20 09:44:08
+@@ -0,0 +1,19 @@
++fixtures/FIXTURE_SCHEMA.json
++fixtures/donor_bound/FIXTURE_PROVENANCE.json
++fixtures/false_green/SUITE.json
++fixtures/original/SUITE.json
++policy/publication_gate.example.json
++source/publication_gate/__init__.py
++source/publication_gate/authority.py
++source/publication_gate/bounded_path.py
++source/publication_gate/claim_gate.py
++source/publication_gate/cli.py
++source/publication_gate/correspondence.py
++source/publication_gate/identity.py
++source/publication_gate/inventory.py
++source/publication_gate/projection.py
++source/publication_gate/provenance.py
++source/publication_gate/receipt.py
++source/publication_gate/test_binding.py
++tests/run_cold_campaign.py
++tests/test_gate.py
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/LICENSE PREVIEW/LICENSE
+--- BASE/LICENSE	1970-01-01 01:00:00
++++ PREVIEW/LICENSE	2026-08-20 09:44:08
+@@ -0,0 +1,201 @@
++                                 Apache License
++                           Version 2.0, January 2004
++                        http://www.apache.org/licenses/
++
++   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
++
++   1. Definitions.
++
++      "License" shall mean the terms and conditions for use, reproduction,
++      and distribution as defined by Sections 1 through 9 of this document.
++
++      "Licensor" shall mean the copyright owner or entity authorized by
++      the copyright owner that is granting the License.
++
++      "Legal Entity" shall mean the union of the acting entity and all
++      other entities that control, are controlled by, or are under common
++      control with that entity. For the purposes of this definition,
++      "control" means (i) the power, direct or indirect, to cause the
++      direction or management of such entity, whether by contract or
++      otherwise, or (ii) ownership of fifty percent (50%) or more of the
++      outstanding shares, or (iii) beneficial ownership of such entity.
++
++      "You" (or "Your") shall mean an individual or Legal Entity
++      exercising permissions granted by this License.
++
++      "Source" form shall mean the preferred form for making modifications,
++      including but not limited to software source code, documentation
++      source, and configuration files.
++
++      "Object" form shall mean any form resulting from mechanical
++      transformation or translation of a Source form, including but
++      not limited to compiled object code, generated documentation,
++      and conversions to other media types.
++
++      "Work" shall mean the work of authorship, whether in Source or
++      Object form, made available under the License, as indicated by a
++      copyright notice that is included in or attached to the work
++      (an example is provided in the Appendix below).
++
++      "Derivative Works" shall mean any work, whether in Source or Object
++      form, that is based on (or derived from) the Work and for which the
++      editorial revisions, annotations, elaborations, or other modifications
++      represent, as a whole, an original work of authorship. For the purposes
++      of this License, Derivative Works shall not include works that remain
++      separable from, or merely link (or bind by name) to the interfaces of,
++      the Work and Derivative Works thereof.
++
++      "Contribution" shall mean any work of authorship, including
++      the original version of the Work and any modifications or additions
++      to that Work or Derivative Works thereof, that is intentionally
++      submitted to Licensor for inclusion in the Work by the copyright owner
++      or by an individual or Legal Entity authorized to submit on behalf of
++      the copyright owner. For the purposes of this definition, "submitted"
++      means any form of electronic, verbal, or written communication sent
++      to the Licensor or its representatives, including but not limited to
++      communication on electronic mailing lists, source code control systems,
++      and issue tracking systems that are managed by, or on behalf of, the
++      Licensor for the purpose of discussing and improving the Work, but
++      excluding communication that is conspicuously marked or otherwise
++      designated in writing by the copyright owner as "Not a Contribution."
++
++      "Contributor" shall mean Licensor and any individual or Legal Entity
++      on behalf of whom a Contribution has been received by Licensor and
++      subsequently incorporated within the Work.
++
++   2. Grant of Copyright License. Subject to the terms and conditions of
++      this License, each Contributor hereby grants to You a perpetual,
++      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
++      copyright license to reproduce, prepare Derivative Works of,
++      publicly display, publicly perform, sublicense, and distribute the
++      Work and such Derivative Works in Source or Object form.
++
++   3. Grant of Patent License. Subject to the terms and conditions of
++      this License, each Contributor hereby grants to You a perpetual,
++      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
++      (except as stated in this section) patent license to make, have made,
++      use, offer to sell, sell, import, and otherwise transfer the Work,
++      where such license applies only to those patent claims licensable
++      by such Contributor that are necessarily infringed by their
++      Contribution(s) alone or by combination of their Contribution(s)
++      with the Work to which such Contribution(s) was submitted. If You
++      institute patent litigation against any entity (including a
++      cross-claim or counterclaim in a lawsuit) alleging that the Work
++      or a Contribution incorporated within the Work constitutes direct
++      or contributory patent infringement, then any patent licenses
++      granted to You under this License for that Work shall terminate
++      as of the date such litigation is filed.
++
++   4. Redistribution. You may reproduce and distribute copies of the
++      Work or Derivative Works thereof in any medium, with or without
++      modifications, and in Source or Object form, provided that You
++      meet the following conditions:
++
++      (a) You must give any other recipients of the Work or
++          Derivative Works a copy of this License; and
++
++      (b) You must cause any modified files to carry prominent notices
++          stating that You changed the files; and
++
++      (c) You must retain, in the Source form of any Derivative Works
++          that You distribute, all copyright, patent, trademark, and
++          attribution notices from the Source form of the Work,
++          excluding those notices that do not pertain to any part of
++          the Derivative Works; and
++
++      (d) If the Work includes a "NOTICE" text file as part of its
++          distribution, then any Derivative Works that You distribute must
++          include a readable copy of the attribution notices contained
++          within such NOTICE file, excluding those notices that do not
++          pertain to any part of the Derivative Works, in at least one
++          of the following places: within a NOTICE text file distributed
++          as part of the Derivative Works; within the Source form or
++          documentation, if provided along with the Derivative Works; or,
++          within a display generated by the Derivative Works, if and
++          wherever such third-party notices normally appear. The contents
++          of the NOTICE file are for informational purposes only and
++          do not modify the License. You may add Your own attribution
++          notices within Derivative Works that You distribute, alongside
++          or as an addendum to the NOTICE text from the Work, provided
++          that such additional attribution notices cannot be construed
++          as modifying the License.
++
++      You may add Your own copyright statement to Your modifications and
++      may provide additional or different license terms and conditions
++      for use, reproduction, or distribution of Your modifications, or
++      for any such Derivative Works as a whole, provided Your use,
++      reproduction, and distribution of the Work otherwise complies with
++      the conditions stated in this License.
++
++   5. Submission of Contributions. Unless You explicitly state otherwise,
++      any Contribution intentionally submitted for inclusion in the Work
++      by You to the Licensor shall be under the terms and conditions of
++      this License, without any additional terms or conditions.
++      Notwithstanding the above, nothing herein shall supersede or modify
++      the terms of any separate license agreement you may have executed
++      with Licensor regarding such Contributions.
++
++   6. Trademarks. This License does not grant permission to use the trade
++      names, trademarks, service marks, or product names of the Licensor,
++      except as required for reasonable and customary use in describing the
++      origin of the Work and reproducing the content of the NOTICE file.
++
++   7. Disclaimer of Warranty. Unless required by applicable law or
++      agreed to in writing, Licensor provides the Work (and each
++      Contributor provides its Contributions) on an "AS IS" BASIS,
++      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
++      implied, including, without limitation, any warranties or conditions
++      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
++      PARTICULAR PURPOSE. You are solely responsible for determining the
++      appropriateness of using or redistributing the Work and assume any
++      risks associated with Your exercise of permissions under this License.
++
++   8. Limitation of Liability. In no event and under no legal theory,
++      whether in tort (including negligence), contract, or otherwise,
++      unless required by applicable law (such as deliberate and grossly
++      negligent acts) or agreed to in writing, shall any Contributor be
++      liable to You for damages, including any direct, indirect, special,
++      incidental, or consequential damages of any character arising as a
++      result of this License or out of the use or inability to use the
++      Work (including but not limited to damages for loss of goodwill,
++      work stoppage, computer failure or malfunction, or any and all
++      other commercial damages or losses), even if such Contributor
++      has been advised of the possibility of such damages.
++
++   9. Accepting Warranty or Additional Liability. While redistributing
++      the Work or Derivative Works thereof, You may choose to offer,
++      and charge a fee for, acceptance of support, warranty, indemnity,
++      or other liability obligations and/or rights consistent with this
++      License. However, in accepting such obligations, You may act only
++      on Your own behalf and on Your sole responsibility, not on behalf
++      of any other Contributor, and only if You agree to indemnify,
++      defend, and hold each Contributor harmless for any liability
++      incurred by, or claims asserted against, such Contributor by reason
++      of your accepting any such warranty or additional liability.
++
++   END OF TERMS AND CONDITIONS
++
++   APPENDIX: How to apply the Apache License to your work.
++
++      To apply the Apache License to your work, attach the following
++      boilerplate notice, with the fields enclosed by brackets "[]"
++      replaced with your own identifying information. (Don't include
++      the brackets!)  The text should be enclosed in the appropriate
++      comment syntax for the file format. We also recommend that a
++      file or class name and description of purpose be included on the
++      same "printed page" as the copyright notice for easier
++      identification within third-party archives.
++
++   Copyright [yyyy] [name of copyright owner]
++
++   Licensed under the Apache License, Version 2.0 (the "License");
++   you may not use this file except in compliance with the License.
++   You may obtain a copy of the License at
++
++       http://www.apache.org/licenses/LICENSE-2.0
++
++   Unless required by applicable law or agreed to in writing, software
++   distributed under the License is distributed on an "AS IS" BASIS,
++   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++   See the License for the specific language governing permissions and
++   limitations under the License.
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/NOTICE PREVIEW/NOTICE
+--- BASE/NOTICE	1970-01-01 01:00:00
++++ PREVIEW/NOTICE	2026-08-20 09:44:08
+@@ -0,0 +1 @@
++Copyright 2026 Loek Verdonk
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/PUBLICATION_DIFF_CLASSIFICATION.tsv PREVIEW/PUBLICATION_DIFF_CLASSIFICATION.tsv
+--- BASE/PUBLICATION_DIFF_CLASSIFICATION.tsv	1970-01-01 01:00:00
++++ PREVIEW/PUBLICATION_DIFF_CLASSIFICATION.tsv	2026-08-20 09:44:08
+@@ -0,0 +1,27 @@
++path	class
++FUNCTIONAL_CORE_AFTER.sha256	DOCUMENTATION_PUBLIC_CLEAN
++FUNCTIONAL_CORE_AFTER.txt	DOCUMENTATION_PUBLIC_CLEAN
++FUNCTIONAL_CORE_BEFORE.sha256	DOCUMENTATION_PUBLIC_CLEAN
++FUNCTIONAL_CORE_BEFORE.txt	DOCUMENTATION_PUBLIC_CLEAN
++LICENSE	LICENSE_ADDED
++MANIFEST.sha256	MANIFEST_REGENERATED
++NOTICE	NOTICE_ADDED
++PUBLICATION_DIFF.patch	DOCUMENTATION_PUBLIC_CLEAN
++PUBLICATION_DIFF_CLASSIFICATION.tsv	DOCUMENTATION_PUBLIC_CLEAN
++PUBLIC_CLEAN_GREP_COMMANDS.txt	DOCUMENTATION_PUBLIC_CLEAN
++PUBLIC_CLEAN_GREP_OUTPUT.txt	DOCUMENTATION_PUBLIC_CLEAN
++PUBLIC_CLEAN_TABLE_HANDOFF.json	DOCUMENTATION_PUBLIC_CLEAN
++PUBLIC_CLEAN_TABLE_HANDOFF.md	DOCUMENTATION_PUBLIC_CLEAN
++README.md	README_PUBLICATION_BOUNDARY
++TABLE_HANDOFF.md	DOCUMENTATION_PUBLIC_CLEAN
++TREE.txt	MANIFEST_REGENERATED
++checks/01_UNIT_COMMAND.txt	DOCUMENTATION_PUBLIC_CLEAN
++checks/01_UNIT_EXIT_CODE.txt	DOCUMENTATION_PUBLIC_CLEAN
++checks/01_UNIT_STDERR.txt	DOCUMENTATION_PUBLIC_CLEAN
++checks/01_UNIT_STDOUT.txt	DOCUMENTATION_PUBLIC_CLEAN
++checks/02_COLD_CAMPAIGN_COMMAND.txt	DOCUMENTATION_PUBLIC_CLEAN
++checks/02_COLD_CAMPAIGN_EXIT_CODE.txt	DOCUMENTATION_PUBLIC_CLEAN
++checks/02_COLD_CAMPAIGN_STDERR.txt	DOCUMENTATION_PUBLIC_CLEAN
++checks/02_COLD_CAMPAIGN_STDOUT.txt	DOCUMENTATION_PUBLIC_CLEAN
++evidence/LICENSE_BINDING.json	EVIDENCE_PATH_REDACTION
++evidence/PUBLIC_CLEAN_BASE_BINDING.json	EVIDENCE_PATH_REDACTION
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/PUBLIC_CLEAN_GREP_COMMANDS.txt PREVIEW/PUBLIC_CLEAN_GREP_COMMANDS.txt
+--- BASE/PUBLIC_CLEAN_GREP_COMMANDS.txt	1970-01-01 01:00:00
++++ PREVIEW/PUBLIC_CLEAN_GREP_COMMANDS.txt	2026-08-20 09:44:08
+@@ -0,0 +1,9 @@
++# Run from the public-candidate root. Both commands append raw matches to
++# PUBLIC_CLEAN_GREP_OUTPUT.txt. Character classes keep the scan command from
++# becoming a false match for the sensitive strings it detects.
++
++rg -n -I --hidden --no-ignore-vcs -e '/(?:U[s]ers|p[r]ivate|h[o]me|V[o]lumes|o[p]t/h[o]mebrew)/[^[:space:]"<>)]+' -e 'C:\\U[s]ers\\[^[:space:]"<>)]+' -e '[[:alnum:]._%+-]+@[[:alnum:].-]+\.[[:alpha:]]{2,}' -e 'Documents/B[O]NSAI|/D[o]wnloads/|/(?:private/)?t[m]p/[^[:space:]"<>)]+' . >> PUBLIC_CLEAN_GREP_OUTPUT.txt || true
++
++current_user=$(id -un); current_host=$(hostname); current_host_short=$(hostname -s); rg -n -I --hidden --no-ignore-vcs -e "(^|[/\\\\])${current_user}([/\\\\]|$)|${current_user}@|${current_host}|${current_host_short}" . >> PUBLIC_CLEAN_GREP_OUTPUT.txt || true
++
++find . -print | rg -n -e '/(?:U[s]ers|p[r]ivate|h[o]me|V[o]lumes|o[p]t/h[o]mebrew)/' -e 'C:\\U[s]ers\\' -e 'Documents/B[O]NSAI|/D[o]wnloads/|/(?:private/)?t[m]p/' >> PUBLIC_CLEAN_GREP_OUTPUT.txt || true
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/PUBLIC_CLEAN_TABLE_HANDOFF.json PREVIEW/PUBLIC_CLEAN_TABLE_HANDOFF.json
+--- BASE/PUBLIC_CLEAN_TABLE_HANDOFF.json	1970-01-01 01:00:00
++++ PREVIEW/PUBLIC_CLEAN_TABLE_HANDOFF.json	2026-08-20 09:44:08
+@@ -0,0 +1,49 @@
++{
++  "schema": "public-clean-table-handoff-v1",
++  "questions": [
++    {
++      "id": "Q1_IDENTITY",
++      "question": "Is the functional core byte-identical to frozen V0.9.1?",
++      "answer": "YES"
++    },
++    {
++      "id": "Q2_PRIVACY",
++      "question": "Does the complete public payload contain zero unwanted local/private references, supported by raw zero-match scan evidence?",
++      "answer": "YES"
++    },
++    {
++      "id": "Q3_HONESTY",
++      "question": "Does README prominently contain the research-preview label, NOT CLAIMED boundary, all seven known open attacks, and the statement that READY_FOR_HUMAN_GATE is not GO_PUBLIC?",
++      "answer": "YES"
++    },
++    {
++      "id": "Q4_INTEGRITY",
++      "question": "Do existing packaging/integrity checks pass and does the final manifest correspond exactly to the shipped bytes?",
++      "answer": "YES"
++    }
++  ],
++  "frozen_v0_9_1_identity": "PASS",
++  "functional_core_byte_identical": "YES",
++  "license_file": "Apache-2.0",
++  "notice_present": "YES",
++  "public_clean_grep_matches": 0,
++  "known_open_attacks_in_readme": 7,
++  "not_claimed_boundary_present": "YES",
++  "research_preview_label_present": "YES",
++  "ready_for_human_gate_not_go_public_present": "YES",
++  "packaging_integrity": "PASS",
++  "manifest_mismatches": 0,
++  "unmanifested_payloads": 0,
++  "path_traversal": 0,
++  "duplicate_entries": 0,
++  "case_collisions": 0,
++  "symlinks": 0,
++  "functional_code_changed": "NO",
++  "new_tests_added": "NO",
++  "known_attacks_repaired": "NO",
++  "commits_created": "NO",
++  "pushes_created": "NO",
++  "github_mutated": "NO",
++  "publication_occurred": "NO",
++  "terminal_status": "READY_FOR_LOEK_GO_PUBLIC"
++}
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/PUBLIC_CLEAN_TABLE_HANDOFF.md PREVIEW/PUBLIC_CLEAN_TABLE_HANDOFF.md
+--- BASE/PUBLIC_CLEAN_TABLE_HANDOFF.md	1970-01-01 01:00:00
++++ PREVIEW/PUBLIC_CLEAN_TABLE_HANDOFF.md	2026-08-20 09:44:08
+@@ -0,0 +1,78 @@
++# Public-clean table handoff
++
++This handoff asks exactly four questions. It is a preparation receipt, not a
++publication act. The detached archive digest is printed by the final assembly
++step because an archive cannot contain its own digest without changing it.
++
++## Q1 — IDENTITY
++
++Is the functional core byte-identical to frozen V0.9.1?
++
++`YES`
++
++## Q2 — PRIVACY
++
++Does the complete public payload contain zero unwanted local/private
++references, supported by raw zero-match scan evidence?
++
++`YES`
++
++## Q3 — HONESTY
++
++Does README prominently contain `Experimental Research Preview`, `NOT
++CLAIMED`, all seven known open attacks, and
++`READY_FOR_HUMAN_GATE ≠ GO_PUBLIC`?
++
++`YES`
++
++## Q4 — INTEGRITY
++
++Do existing packaging/integrity checks pass and does the final manifest
++correspond exactly to the shipped bytes?
++
++`YES`
++
++### Deterministic manifest rule
++
++`TREE.txt` is the C-locale sorted relative path list of every regular shipped
++file, including `TREE.txt` and `MANIFEST.sha256`. `MANIFEST.sha256` contains a
++SHA-256 line for every path in `TREE.txt` except `MANIFEST.sha256` itself,
++using two spaces between digest and relative path. Symlinks are forbidden.
++
++```text
++PUBLIC_CANDIDATE_PATH=<PUBLIC_CANDIDATE_ROOT>
++PUBLIC_ZIP_PATH=<DETACHED_PUBLIC_ZIP>
++PUBLIC_ZIP_SHA256=<DETACHED_AFTER_BUILD>
++
++FROZEN_V0_9_1_IDENTITY=PASS
++FUNCTIONAL_CORE_BYTE_IDENTICAL=YES
++
++LICENSE_FILE=Apache-2.0
++NOTICE_PRESENT=YES
++
++PUBLIC_CLEAN_GREP_MATCHES=0
++
++KNOWN_OPEN_ATTACKS_IN_README=7
++NOT_CLAIMED_BOUNDARY_PRESENT=YES
++RESEARCH_PREVIEW_LABEL_PRESENT=YES
++READY_FOR_HUMAN_GATE_NOT_GO_PUBLIC_PRESENT=YES
++
++PACKAGING_INTEGRITY=PASS
++MANIFEST_MISMATCHES=0
++UNMANIFESTED_PAYLOADS=0
++PATH_TRAVERSAL=0
++DUPLICATE_ENTRIES=0
++CASE_COLLISIONS=0
++SYMLINKS=0
++
++FUNCTIONAL_CODE_CHANGED=NO
++NEW_TESTS_ADDED=NO
++KNOWN_ATTACKS_REPAIRED=NO
++
++COMMITS_CREATED=NO
++PUSHES_CREATED=NO
++GITHUB_MUTATED=NO
++PUBLICATION_OCCURRED=NO
++
++TERMINAL_STATUS=READY_FOR_LOEK_GO_PUBLIC
++```
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/README.md PREVIEW/README.md
+--- BASE/README.md	2026-08-20 12:00:00
++++ PREVIEW/README.md	2026-08-20 09:44:08
+@@ -1,14 +1,73 @@
+-# No Silent Landing Publication Gate V0.9.1 Candidate
++# No Silent Landing Publication Gate V0.9.1
+ 
+-No Silent Landing Publication Gate is a read-only pre-publication correspondence check. It binds the exact candidate being shipped to its inventory, configured tests, public claims, provenance evidence, and authority receipts.
++**STATUS: Experimental Research Preview**
+ 
++**License: Apache-2.0**
++
++No Silent Landing Publication Gate is a read-only pre-publication
++correspondence gate. It binds a publication candidate to configured inventory,
++tests, claims, provenance inputs and authority receipts, and includes synthetic
++adversarial fixtures for known false-green failure modes.
++
++```text
++READY_FOR_HUMAN_GATE ≠ GO_PUBLIC
++```
++
++`READY_FOR_HUMAN_GATE` means only that the configured bounded checks reached
++their human-review boundary. It is never publication approval.
++
++## NOT CLAIMED
++
++V0.9.1 does **not** claim:
++
++- production readiness;
++- security certification;
++- legal or compliance certification;
++- general validation;
++- complete false-green coverage;
++- novelty;
++- universal semantic claim verification;
++- human identity verification.
++
++## KNOWN OPEN ATTACKS
++
++1. Checker presence does not yet prove that the intended checker executed.
++2. Free-form public prose is not yet mechanically bound to the typed predicate
++   used as evidence.
++3. Some ignored/cache surfaces such as `__pycache__` may escape current
++   inventory coverage.
++4. Current candidate identity does not bind every filesystem
++   mode/executable-bit semantic.
++5. Without stronger host isolation, equal before/after bytes do not prove that
++   transient writes never occurred.
++6. Policy mutation during execution needs stronger frozen-policy / terminal-
++   policy correspondence.
++7. Source mutation during execution needs terminal source re-binding.
++
++These are known open attack vectors. They are not claimed to be fixed in
++V0.9.1. This list is not claimed to be exhaustive.
++
++If you find another false green, please report the smallest reproducible
++witness.
++
++## Research lineage
++
+ V0.9.1 is a bounded false-green repair of the frozen V0.9 candidate. The integrated candidate re-expresses selected bounded mechanisms and attack shapes from earlier donor lineages. It does not inherit the historical verification status of those donor products.
+ 
++This candidate does not claim complete donor transplantation, inherited donor
++validation, novelty, industry-first status, or complete framework integration.
++
++## Bounded behavior
++
+ Configured tests run on an identity-bound disposable execution copy, not directly on the publication candidate. The receipt proves the execution-copy birth identity equals the candidate identity and separately records both after states.
+ 
+ The claim gate mechanically validates only supported structured predicates it knows how to recompute. It does not establish arbitrary semantic truth. Free prose is `NOT_ESTABLISHED_BY_GATE`.
+ 
+-It does not certify security, truth, legal compliance, provenance completeness, human identity, or publication approval. The only runtime terminal states are `READY_FOR_HUMAN_GATE` and `HOLD`.
++It does not certify security, truth, legal compliance, provenance completeness,
++human identity, or publication approval. The only runtime terminal states are
++`READY_FOR_HUMAN_GATE` and `HOLD`.
++
++## Running the bounded gate
+ 
+ Run from this directory:
+ 
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/TABLE_HANDOFF.md PREVIEW/TABLE_HANDOFF.md
+--- BASE/TABLE_HANDOFF.md	2026-08-20 12:00:00
++++ PREVIEW/TABLE_HANDOFF.md	2026-08-20 09:44:08
+@@ -1,4 +1,10 @@
+-# Table handoff
++# Historical V0.9.1 candidate table handoff
++
++This file is retained as historical evidence from the frozen V0.9.1 candidate.
++It describes the earlier cold-table state before the separately authorized
++Apache-2.0 research-preview preparation. It is not the current public-clean
++handoff. See `PUBLIC_CLEAN_TABLE_HANDOFF.md` for the four-question preview
++review.
+ 
+ ```text
+ CANDIDATE_PATH=<CANDIDATE_ROOT>
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/checks/01_UNIT_COMMAND.txt PREVIEW/checks/01_UNIT_COMMAND.txt
+--- BASE/checks/01_UNIT_COMMAND.txt	1970-01-01 01:00:00
++++ PREVIEW/checks/01_UNIT_COMMAND.txt	2026-08-20 09:44:08
+@@ -0,0 +1 @@
++PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=source python3 -m unittest tests.test_gate
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/checks/01_UNIT_EXIT_CODE.txt PREVIEW/checks/01_UNIT_EXIT_CODE.txt
+--- BASE/checks/01_UNIT_EXIT_CODE.txt	1970-01-01 01:00:00
++++ PREVIEW/checks/01_UNIT_EXIT_CODE.txt	2026-08-20 09:44:08
+@@ -0,0 +1 @@
++0
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/checks/01_UNIT_STDERR.txt PREVIEW/checks/01_UNIT_STDERR.txt
+--- BASE/checks/01_UNIT_STDERR.txt	1970-01-01 01:00:00
++++ PREVIEW/checks/01_UNIT_STDERR.txt	2026-08-20 09:44:08
+@@ -0,0 +1,5 @@
++......
++----------------------------------------------------------------------
++Ran 6 tests in 3.851s
++
++OK
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/checks/01_UNIT_STDOUT.txt PREVIEW/checks/01_UNIT_STDOUT.txt
+--- BASE/checks/01_UNIT_STDOUT.txt	1970-01-01 01:00:00
++++ PREVIEW/checks/01_UNIT_STDOUT.txt	2026-08-20 09:44:08
+@@ -0,0 +1 @@
++{"campaign_oracle": {"executed": 3, "killed": 3, "required": 3, "results": [{"id": "ORACLE01", "killed": true}, {"id": "ORACLE02", "killed": true}, {"id": "ORACLE03", "killed": true}]}, "fixture_semantics_repaired": true, "new_false_green": {"executed": 7, "killed_by_expected_finding": 7, "required": 7, "survived": 0, "wrong_reason_hold": 0}, "original": {"executed": 14, "killed_by_expected_finding": 14, "required": 14, "survived": 0, "wrong_reason_hold": 0}, "positive_control": "READY_FOR_HUMAN_GATE", "publication_candidate_directly_mutated_by_tests": "NO", "schema": "cold-campaign-v0.9.1", "terminal_status": "READY_FOR_COLD_TABLE"}
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/checks/02_COLD_CAMPAIGN_COMMAND.txt PREVIEW/checks/02_COLD_CAMPAIGN_COMMAND.txt
+--- BASE/checks/02_COLD_CAMPAIGN_COMMAND.txt	1970-01-01 01:00:00
++++ PREVIEW/checks/02_COLD_CAMPAIGN_COMMAND.txt	2026-08-20 09:44:08
+@@ -0,0 +1 @@
++PYTHONDONTWRITEBYTECODE=1 python3 tests/run_cold_campaign.py
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/checks/02_COLD_CAMPAIGN_EXIT_CODE.txt PREVIEW/checks/02_COLD_CAMPAIGN_EXIT_CODE.txt
+--- BASE/checks/02_COLD_CAMPAIGN_EXIT_CODE.txt	1970-01-01 01:00:00
++++ PREVIEW/checks/02_COLD_CAMPAIGN_EXIT_CODE.txt	2026-08-20 09:44:08
+@@ -0,0 +1 @@
++0
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/checks/02_COLD_CAMPAIGN_STDOUT.txt PREVIEW/checks/02_COLD_CAMPAIGN_STDOUT.txt
+--- BASE/checks/02_COLD_CAMPAIGN_STDOUT.txt	1970-01-01 01:00:00
++++ PREVIEW/checks/02_COLD_CAMPAIGN_STDOUT.txt	2026-08-20 09:44:08
+@@ -0,0 +1 @@
++{"campaign_oracle": {"executed": 3, "killed": 3, "required": 3, "results": [{"id": "ORACLE01", "killed": true}, {"id": "ORACLE02", "killed": true}, {"id": "ORACLE03", "killed": true}]}, "fixture_semantics_repaired": true, "new_false_green": {"executed": 7, "killed_by_expected_finding": 7, "required": 7, "survived": 0, "wrong_reason_hold": 0}, "original": {"executed": 14, "killed_by_expected_finding": 14, "required": 14, "survived": 0, "wrong_reason_hold": 0}, "positive_control": "READY_FOR_HUMAN_GATE", "publication_candidate_directly_mutated_by_tests": "NO", "schema": "cold-campaign-v0.9.1", "terminal_status": "READY_FOR_COLD_TABLE"}
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/evidence/LICENSE_BINDING.json PREVIEW/evidence/LICENSE_BINDING.json
+--- BASE/evidence/LICENSE_BINDING.json	1970-01-01 01:00:00
++++ PREVIEW/evidence/LICENSE_BINDING.json	2026-08-20 09:44:08
+@@ -0,0 +1,10 @@
++{
++  "schema": "local-license-binding-v1",
++  "license": "Apache-2.0",
++  "source_object": "<LOCAL_BOUND_LICENSE_SOURCE>",
++  "source_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
++  "shipped_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
++  "byte_identical": true,
++  "reconstructed_from_memory": false,
++  "external_research_used": false
++}
+diff -ruN --exclude=MANIFEST.sha256 --exclude=TREE.txt --exclude=PUBLICATION_DIFF.patch BASE/evidence/PUBLIC_CLEAN_BASE_BINDING.json PREVIEW/evidence/PUBLIC_CLEAN_BASE_BINDING.json
+--- BASE/evidence/PUBLIC_CLEAN_BASE_BINDING.json	1970-01-01 01:00:00
++++ PREVIEW/evidence/PUBLIC_CLEAN_BASE_BINDING.json	2026-08-20 09:44:08
+@@ -0,0 +1,8 @@
++{
++  "schema": "public-clean-base-binding-v1",
++  "base_object": "<FROZEN_V0_9_1_ZIP>",
++  "expected_sha256": "13daee4de628646467647949af19960e84db9ed4d01ae3dbff37ea9b1d1ae366",
++  "actual_sha256": "13daee4de628646467647949af19960e84db9ed4d01ae3dbff37ea9b1d1ae366",
++  "status": "PASS",
++  "frozen_source_modified": false
++}

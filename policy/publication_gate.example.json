@@ -1,0 +1,15 @@
+{
+  "version":"publication-gate-policy-v0.9.1-example",
+  "shipping_set":[{"path":"README.md","sha256":"<SHA256>","provenance":"PROJECT_SOURCE"}],
+  "permitted_mutation_surfaces":["README.md"],
+  "generated_expected_surfaces":[],
+  "forbidden_mutation_surfaces":[".env","*.pem","*.key"],
+  "required_checkers":["check.py"],
+  "required_fixtures":["fixtures/positive.json"],
+  "trusted_roots":[{"path":"policy-root.json","sha256":"<SHA256>"}],
+  "test":{"command":["python3","check.py"],"required_results":["result.json"],"timeout_seconds":120},
+  "claims":[{"id":"C1","claim":"configured test exits zero","predicate":"TEST_EXIT_EQUALS","test_id":"unit","expected":0,"evidence":["test:unit"],"status":"SUPPORTED_WITHIN_SCOPE","public":true}],
+  "permitted_authority_roles":["PUBLICATION_AUTHORITY"],
+  "authority_receipts":[{"id":"HUMAN-1","role":"PUBLICATION_AUTHORITY","candidate_tree_id":"<TREE_ID>","complete":true}],
+  "license_decision_required":true
+}

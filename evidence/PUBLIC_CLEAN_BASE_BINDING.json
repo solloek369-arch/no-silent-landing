@@ -1,0 +1,8 @@
+{
+  "schema": "public-clean-base-binding-v1",
+  "base_object": "<FROZEN_V0_9_1_ZIP>",
+  "expected_sha256": "13daee4de628646467647949af19960e84db9ed4d01ae3dbff37ea9b1d1ae366",
+  "actual_sha256": "13daee4de628646467647949af19960e84db9ed4d01ae3dbff37ea9b1d1ae366",
+  "status": "PASS",
+  "frozen_source_modified": false
+}

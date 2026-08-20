@@ -1,0 +1,6 @@
+{
+  "suite": "publication-gate-v0.9.1",
+  "source_placeholders": {"base":"<BASE_V0_9>","claim_protection":"<DONOR_CLAIM_PROTECTION>","source_gate":"<DONOR_SOURCE_GATE>","tmaa":"<DONOR_TMAA>"},
+  "lineage_statement": "Selected bounded mechanisms and attack shapes are re-expressed; historical donor product status is not inherited.",
+  "fixture_semantics_repaired": true
+}

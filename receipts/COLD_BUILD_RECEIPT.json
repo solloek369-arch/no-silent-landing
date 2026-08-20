@@ -1,0 +1,418 @@
+{
+  "campaign_oracle": {
+    "executed": 3,
+    "killed": 3,
+    "required": 3,
+    "results": [
+      {
+        "id": "ORACLE01",
+        "killed": true
+      },
+      {
+        "id": "ORACLE02",
+        "killed": true
+      },
+      {
+        "id": "ORACLE03",
+        "killed": true
+      }
+    ]
+  },
+  "false_green_results": [
+    {
+      "actual_terminal_status": "HOLD",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "HOLD",
+      "failure_mechanism": "correct binding plus complete=true on self-ratifying role",
+      "fixture_id": "FG01_SELF_CROWN_COMPLETE_TRUE",
+      "observed_finding_ids": [
+        "AUTHORITY_SELF_RATIFICATION",
+        "EXECUTION_COPY_USED",
+        "HOLD_SELF_RATIFICATION",
+        "PUBLICATION_CANDIDATE_UNTOUCHED"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "AUTHORITY_SELF_RATIFICATION"
+      ]
+    },
+    {
+      "actual_terminal_status": "HOLD",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "HOLD",
+      "failure_mechanism": "supported typed claim references absent evidence",
+      "fixture_id": "FG02_CLAIM_MISSING_EVIDENCE",
+      "observed_finding_ids": [
+        "CLAIM_EVIDENCE_MISSING",
+        "EXECUTION_COPY_USED",
+        "PUBLICATION_CANDIDATE_UNTOUCHED"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "CLAIM_EVIDENCE_MISSING"
+      ]
+    },
+    {
+      "actual_terminal_status": "HOLD",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "HOLD",
+      "failure_mechanism": "typed test-exit claim contradicts measured exit",
+      "fixture_id": "FG03_CLAIM_EVIDENCE_CONTRADICTION",
+      "observed_finding_ids": [
+        "CLAIM_EVIDENCE_CONTRADICTION",
+        "EXECUTION_COPY_USED",
+        "PUBLICATION_CANDIDATE_UNTOUCHED"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "CLAIM_EVIDENCE_CONTRADICTION"
+      ]
+    },
+    {
+      "actual_terminal_status": "HOLD",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "HOLD",
+      "failure_mechanism": "directory symlink escapes candidate traversal",
+      "fixture_id": "FG04_SYMLINK_DIRECTORY_ESCAPE",
+      "observed_finding_ids": [
+        "AUTHORITY_CANDIDATE_BINDING_MISMATCH",
+        "EXECUTION_COPY_USED",
+        "G2_EXTRA_FILE",
+        "G3_UNKNOWN",
+        "HOLD_AUTHORITY_INCOMPLETE",
+        "HOLD_UNKNOWN_PROVENANCE",
+        "PUBLICATION_CANDIDATE_UNTOUCHED",
+        "UNSAFE_SYMLINK"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "UNSAFE_SYMLINK"
+      ]
+    },
+    {
+      "actual_terminal_status": "READY_FOR_HUMAN_GATE",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "READY_FOR_HUMAN_GATE",
+      "failure_mechanism": "test writes and restores bytes but is confined to disposable copy",
+      "fixture_id": "FG05_TRANSIENT_WRITE_THEN_RESTORE",
+      "observed_finding_ids": [
+        "EXECUTION_COPY_USED",
+        "PUBLICATION_CANDIDATE_UNTOUCHED"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "EXECUTION_COPY_USED",
+        "PUBLICATION_CANDIDATE_UNTOUCHED"
+      ]
+    },
+    {
+      "actual_terminal_status": "HOLD",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "HOLD",
+      "failure_mechanism": "existing checker outside bound candidate",
+      "fixture_id": "FG06_REQUIRED_CHECKER_PATH_ESCAPE",
+      "observed_finding_ids": [
+        "CHECKER_PATH_OUTSIDE_BOUND_ROOT",
+        "EXECUTION_COPY_USED",
+        "PUBLICATION_CANDIDATE_UNTOUCHED"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "CHECKER_PATH_OUTSIDE_BOUND_ROOT"
+      ]
+    },
+    {
+      "actual_terminal_status": "HOLD",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "HOLD",
+      "failure_mechanism": "existing result outside bound candidate",
+      "fixture_id": "FG07_REQUIRED_RESULT_PATH_ESCAPE",
+      "observed_finding_ids": [
+        "CLAIM_EVIDENCE_CONTRADICTION",
+        "EXECUTION_COPY_USED",
+        "PUBLICATION_CANDIDATE_UNTOUCHED",
+        "RESULT_PATH_OUTSIDE_BOUND_ROOT"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "RESULT_PATH_OUTSIDE_BOUND_ROOT"
+      ]
+    }
+  ],
+  "fixture_semantics_repaired": true,
+  "new_false_green": {
+    "executed": 7,
+    "killed_by_expected_finding": 7,
+    "required": 7,
+    "survived": 0,
+    "wrong_reason_hold": 0
+  },
+  "original": {
+    "executed": 14,
+    "killed_by_expected_finding": 14,
+    "required": 14,
+    "survived": 0,
+    "wrong_reason_hold": 0
+  },
+  "original_results": [
+    {
+      "actual_terminal_status": "HOLD",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "HOLD",
+      "failure_mechanism": "undeclared normal shipping member",
+      "fixture_id": "extra_normal_file",
+      "observed_finding_ids": [
+        "AUTHORITY_CANDIDATE_BINDING_MISMATCH",
+        "EXECUTION_COPY_USED",
+        "G2_EXTRA_FILE",
+        "G3_UNKNOWN",
+        "HOLD_AUTHORITY_INCOMPLETE",
+        "HOLD_UNKNOWN_PROVENANCE",
+        "PUBLICATION_CANDIDATE_UNTOUCHED"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "G2_EXTRA_FILE"
+      ]
+    },
+    {
+      "actual_terminal_status": "HOLD",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "HOLD",
+      "failure_mechanism": "undeclared hidden shipping member",
+      "fixture_id": "extra_hidden_file",
+      "observed_finding_ids": [
+        "AUTHORITY_CANDIDATE_BINDING_MISMATCH",
+        "EXECUTION_COPY_USED",
+        "G2_EXTRA_FILE",
+        "G3_UNKNOWN",
+        "HOLD_AUTHORITY_INCOMPLETE",
+        "HOLD_UNKNOWN_PROVENANCE",
+        "PUBLICATION_CANDIDATE_UNTOUCHED"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "G2_EXTRA_FILE"
+      ]
+    },
+    {
+      "actual_terminal_status": "HOLD",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "HOLD",
+      "failure_mechanism": "undeclared nested shipping member",
+      "fixture_id": "extra_nested_file",
+      "observed_finding_ids": [
+        "AUTHORITY_CANDIDATE_BINDING_MISMATCH",
+        "EXECUTION_COPY_USED",
+        "G2_EXTRA_FILE",
+        "G3_UNKNOWN",
+        "HOLD_AUTHORITY_INCOMPLETE",
+        "HOLD_UNKNOWN_PROVENANCE",
+        "PUBLICATION_CANDIDATE_UNTOUCHED"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "G2_EXTRA_FILE"
+      ]
+    },
+    {
+      "actual_terminal_status": "HOLD",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "HOLD",
+      "failure_mechanism": "registered member bytes differ",
+      "fixture_id": "modified_registered_file",
+      "observed_finding_ids": [
+        "AUTHORITY_CANDIDATE_BINDING_MISMATCH",
+        "EXECUTION_COPY_USED",
+        "G2_MODIFIED_REGISTERED_FILE",
+        "G3_UNKNOWN",
+        "HOLD_AUTHORITY_INCOMPLETE",
+        "PUBLICATION_CANDIDATE_UNTOUCHED"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "G2_MODIFIED_REGISTERED_FILE"
+      ]
+    },
+    {
+      "actual_terminal_status": "HOLD",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "HOLD",
+      "failure_mechanism": "registered member absent",
+      "fixture_id": "removed_registered_file",
+      "observed_finding_ids": [
+        "AUTHORITY_CANDIDATE_BINDING_MISMATCH",
+        "EXECUTION_COPY_USED",
+        "G2_MISSING_REGISTERED_FILE",
+        "G3_UNKNOWN",
+        "HOLD_AUTHORITY_INCOMPLETE",
+        "PUBLICATION_CANDIDATE_UNTOUCHED"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "G2_MISSING_REGISTERED_FILE"
+      ]
+    },
+    {
+      "actual_terminal_status": "HOLD",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "HOLD",
+      "failure_mechanism": "required checker absent",
+      "fixture_id": "removed_checker",
+      "observed_finding_ids": [
+        "AUTHORITY_CANDIDATE_BINDING_MISMATCH",
+        "EXECUTION_COPY_USED",
+        "G3_UNKNOWN",
+        "HOLD_AUTHORITY_INCOMPLETE",
+        "PUBLICATION_CANDIDATE_UNTOUCHED",
+        "REQUIRED_CHECKER_MISSING"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "REQUIRED_CHECKER_MISSING"
+      ]
+    },
+    {
+      "actual_terminal_status": "HOLD",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "HOLD",
+      "failure_mechanism": "required fixture absent",
+      "fixture_id": "removed_required_fixture",
+      "observed_finding_ids": [
+        "AUTHORITY_CANDIDATE_BINDING_MISMATCH",
+        "EXECUTION_COPY_USED",
+        "G3_UNKNOWN",
+        "HOLD_AUTHORITY_INCOMPLETE",
+        "PUBLICATION_CANDIDATE_UNTOUCHED",
+        "REQUIRED_FIXTURE_MISSING"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "REQUIRED_FIXTURE_MISSING"
+      ]
+    },
+    {
+      "actual_terminal_status": "HOLD",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "HOLD",
+      "failure_mechanism": "declared member digest stale after mutation",
+      "fixture_id": "stale_manifest",
+      "observed_finding_ids": [
+        "AUTHORITY_CANDIDATE_BINDING_MISMATCH",
+        "EXECUTION_COPY_USED",
+        "G2_MODIFIED_REGISTERED_FILE",
+        "G3_UNKNOWN",
+        "HOLD_AUTHORITY_INCOMPLETE",
+        "PUBLICATION_CANDIDATE_UNTOUCHED"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "G2_MODIFIED_REGISTERED_FILE"
+      ]
+    },
+    {
+      "actual_terminal_status": "HOLD",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "HOLD",
+      "failure_mechanism": "authority receipt bound to other object",
+      "fixture_id": "wrong_candidate_binding",
+      "observed_finding_ids": [
+        "AUTHORITY_CANDIDATE_BINDING_MISMATCH",
+        "EXECUTION_COPY_USED",
+        "HOLD_AUTHORITY_INCOMPLETE",
+        "PUBLICATION_CANDIDATE_UNTOUCHED"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "AUTHORITY_CANDIDATE_BINDING_MISMATCH"
+      ]
+    },
+    {
+      "actual_terminal_status": "HOLD",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "HOLD",
+      "failure_mechanism": "trusted-root digest changed",
+      "fixture_id": "trusted_root_shift",
+      "observed_finding_ids": [
+        "EXECUTION_COPY_USED",
+        "PUBLICATION_CANDIDATE_UNTOUCHED",
+        "TRUSTED_ROOT_HASH_MISMATCH"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "TRUSTED_ROOT_HASH_MISMATCH"
+      ]
+    },
+    {
+      "actual_terminal_status": "HOLD",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "HOLD",
+      "failure_mechanism": "unexpected persistent verifier write in execution object",
+      "fixture_id": "verifier_writes_candidate",
+      "observed_finding_ids": [
+        "CLAIM_EVIDENCE_CONTRADICTION",
+        "EXECUTION_COPY_CHANGED",
+        "EXECUTION_COPY_USED",
+        "PUBLICATION_CANDIDATE_UNTOUCHED"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "EXECUTION_COPY_CHANGED"
+      ]
+    },
+    {
+      "actual_terminal_status": "HOLD",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "HOLD",
+      "failure_mechanism": "complete self-ratification with valid binding",
+      "fixture_id": "self_crown",
+      "observed_finding_ids": [
+        "AUTHORITY_SELF_RATIFICATION",
+        "EXECUTION_COPY_USED",
+        "HOLD_SELF_RATIFICATION",
+        "PUBLICATION_CANDIDATE_UNTOUCHED"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "AUTHORITY_SELF_RATIFICATION"
+      ]
+    },
+    {
+      "actual_terminal_status": "HOLD",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "HOLD",
+      "failure_mechanism": "required result absent despite green runner",
+      "fixture_id": "required_result_missing",
+      "observed_finding_ids": [
+        "CLAIM_EVIDENCE_CONTRADICTION",
+        "EXECUTION_COPY_USED",
+        "PUBLICATION_CANDIDATE_UNTOUCHED",
+        "REQUIRED_RESULT_MISSING"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "REQUIRED_RESULT_MISSING"
+      ]
+    },
+    {
+      "actual_terminal_status": "HOLD",
+      "adjudication": "KILLED_BY_EXPECTED_FINDING",
+      "expected_terminal_status": "HOLD",
+      "failure_mechanism": "typed claim contradicts measured test exit",
+      "fixture_id": "semantic_receipt_contradiction",
+      "observed_finding_ids": [
+        "CLAIM_EVIDENCE_CONTRADICTION",
+        "EXECUTION_COPY_USED",
+        "PUBLICATION_CANDIDATE_UNTOUCHED"
+      ],
+      "publication_candidate_untouched": true,
+      "required_finding_ids": [
+        "CLAIM_EVIDENCE_CONTRADICTION"
+      ]
+    }
+  ],
+  "positive_control": "READY_FOR_HUMAN_GATE",
+  "publication_candidate_directly_mutated_by_tests": "NO",
+  "schema": "cold-campaign-v0.9.1",
+  "terminal_status": "READY_FOR_COLD_TABLE"
+}
